@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function Header({onOpenSub}){return(<header className='border-b py-4 px-6 flex justify-between'><Link href='/' className='text-2xl font-bold'>OTW</Link><button onClick={()=>onOpenSub(true)} className='border px-3 py-1 rounded'>Subscribe</button></header>)}

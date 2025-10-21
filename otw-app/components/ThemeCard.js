@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function ThemeCard({theme}){return(<Link href={`/theme/${theme.slug}`} className='block p-4 border rounded-lg hover:shadow'><div className='font-semibold'>{theme.name}</div><div className='text-sm text-slate-600'>{theme.desc}</div></Link>)}
